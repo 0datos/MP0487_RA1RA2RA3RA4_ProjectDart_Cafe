@@ -145,7 +145,7 @@ bool hassufficientStock(Product product, int quantity) {
 /// [product] The product to update
 /// [quantity] The quantity to deduct
 void updateProductStock(Product product, int quantity) {
-  product.stock -= quantity; //== no
+  product.stock -= quantity; //== noo
 }
 
 /// Calculates total orders for a customer
